@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+  text-decoration: none;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+body {
+  padding: 30px;
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.warrior { background: #c95d55; }
+.mage    { background: #76bedb; }
+.rogue   { background: #6aaa55; }
+
+button, select{
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quest-window {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+}
+#ok-btn{
+  margin-bottom: 0;
+  color: #6aaa55;
+  font-size: 18px;
+}
+
+.hidden { display: none; }

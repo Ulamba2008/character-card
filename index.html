@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Карточка персонажа</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="card" class="card warrior">
+      <h2 id="character-name">Воин</h2>
+      <button id="stats-btn">Характеристики</button>
+      <button id="inventory-btn">Инвентарь</button>
+
+      <div id="stats">
+        <p>Сила: <span id="strength">15</span></p>
+        <p>Ловкость: <span id="agility">5</span></p>
+        <p>Интеллект: <span id="intellect">3</span></p>
+        <p>Опыт: <span id="xp-count">0</span></p>
+      </div>
+
+      <ul id="inventory" class="hidden">
+        <li>Меч</li>
+        <li>Щит</li>
+        <li>Зелье</li>
+      </ul>
+
+      <button id="xp-btn">Выполнить задание</button>
+      <button id="quest-btn">Оповещение квеста</button>
+
+      <select id="theme-select" aria-label="Класс персонажа">
+        <option value="warrior">Воин</option>
+        <option value="mage">Маг</option>
+        <option value="rogue">Разбойник</option>
+      </select>
+    </div>
+    <div id="overlay" class="overlay hidden">
+      <div class="quest-window">
+        <p>Новый квест: Победи дракона!!</p>
+        <button id="ok-btn">ОК</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
